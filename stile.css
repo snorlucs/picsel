@@ -1,0 +1,111 @@
+h1{
+    text-align: center;
+    color: rgb(0, 0, 255);
+}
+
+h3{
+    text-align: center;
+    color: blueviolet;
+}
+
+#gif-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
+.bottone_ovale {
+  display: inline-block;           
+  background-color: #370055;      
+  color: white;
+  padding: 12px 28px;             
+  text-decoration: none;           
+  font-size: 16px;
+  border: none;                   
+  border-radius: 50px;    
+  text-align: center;              
+  margin-left: 45%;            
+}
+
+footer {
+  background-color: #370055; 
+  color: #ffea00;
+  padding: 8%;
+  font-family: 'Press Start 2P', monospace;       
+  margin-top: 45%;
+  bottom: 0;
+} 
+
+
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+
+}   
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 10px 0;
+}
+
+.footer-section ul li a {
+  color: #000000;
+  text-decoration: none;
+
+}
+
+.footer-section h2,
+.footer-section h3 {
+  color: rgb(0, 0, 255) 
+
+}
+
+nav {
+
+    background-color: #370055;
+    padding: 10px;
+    font-family: 'Press Start 2P', monospace;
+
+}   
+
+.menu-section{
+    text-align: center;
+    margin-top: 0%;
+    display: flex;
+    justify-content: center;    
+    position: fixed;
+    top: 0; 
+    z-index: 1000; 
+    width: 100%; 
+    left: 0;   
+}
+
+.menu-section ul {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    display: flex; 
+}
+
+.menu-section li {
+    margin: 0;
+    padding: 10px;
+
+}
+
+.testo {
+    margin-top: 50px; 
+    padding: 20px;
+}
